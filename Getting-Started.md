@@ -55,20 +55,18 @@ sliver > generate --mtls example.com --save /Users/moloch/Desktop --skip-symbols
 [*] Sliver binary saved to: /Users/moloch/Desktop/PROPER_ANTHONY
 ```
 
-The server will also assign codenames to each generated binary i.e. `NEW_GRAPE.exe` you can rename the file to anything you need to, but these codenames will still uniquely identify the generated binary (they're inserted at compile-time). You can also view all previously generated implant binaries with the `slivers` command:
+The server will also assign codenames to each generated binary i.e. `NEW_GRAPE.exe` you can rename the file to anything you need to, but these codenames will still uniquely identify the generated binary (they're inserted at compile-time). You can also view all previously generated implant binaries with the `implants` command:
 
 ```
-sliver > slivers
+sliver > implants
 
-Name                    OS/Arch        Debug  Format
-====                    =======        =====  ======
-CAUTIOUS_PANPIPE        darwin/amd64   false  EXECUTABLE
-LATE_SUBCOMPONENT       windows/amd64  false  SHARED_LIB
-RUBBER_PRINTER          windows/amd64  true   SHARED_LIB
-RACIAL_SPECTACLES       darwin/amd64   false  EXECUTABLE
-MATHEMATICAL_SASH       darwin/amd64   true   SHARED_LIB
-MUSHY_TRADITIONALISM    windows/amd64  false  SHARED_LIB
-SICK_SPY                darwin/amd64   false  EXECUTABLE
+Name              OS/Arch        Debug  Format      Command & Control              
+====              =======        =====  ======      =================              
+EXPLICIT_CARPORT  darwin/amd64   false  EXECUTABLE  [1] dns://example.com.       
+POSSIBLE_PUMP     windows/amd64  false  EXECUTABLE  [1] mtls://example.com:8888  
+ILL_KNITTING      windows/amd64  false  EXECUTABLE  [1] mtls://example.com:8888  
+PETITE_BOW        windows/amd64  false  EXECUTABLE  [1] dns://example.com.       
+ALRIGHT_KINDNESS  windows/amd64  false  EXECUTABLE  [1] https://example.com      
 ```
 
 If you need to re-download a previously generated implant use the `regenerate` command, note that positional arguments (the implant name) comes after the command flags (e.g., `--save`):
